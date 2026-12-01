@@ -1,0 +1,7 @@
+Hello! I am going to show you three simple actions.
+
+I am moving forward now <drive_forward> and looking around.
+
+That seems interesting, so I will turn left <turn_left> to get a better view.
+
+Everything looks fine now, so I will stop here <stop> and wait.

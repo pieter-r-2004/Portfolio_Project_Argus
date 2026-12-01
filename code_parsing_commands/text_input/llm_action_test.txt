@@ -1,0 +1,12 @@
+\<action>look left\</action>
+\<curious>So, what exactly is a large language model?\</curious>
+\<action>look right\</action>
+\<calm>An LLM is an AI system trained on huge amounts of text, learning patterns in language and how words relate to each other.\</calm>
+\<action>look up\</action>
+\<excited>And here's the interesting part: it can use those patterns to generate new text, answer questions, write stories, explain ideas, and even help with code!\</excited>
+\<action>look down\</action>
+\<serious>But an LLM does not think or understand the world exactly like a human. It predicts what text is most appropriate to produce based on its training and the context you give it.\</serious>
+\<action>look right\</action>
+\<hopeful>As these models improve, they can become increasingly useful tools for learning, creativity, communication, and problem-solving.\</hopeful>
+\<action>look left\</action>
+\<memory>LLMs learn language patterns and use them to generate useful text.\</memory>

@@ -1,0 +1,3 @@
+groq
+numpy
+opencv-python

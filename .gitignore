@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+code_parsing_commands/memory.jsonl
+code_vision/latest_scene.json
+code_vision/latest_scene.tmp
+code_vision/identities/*.npy
+code_vision/identities/person_*.json
+.dist/*.log

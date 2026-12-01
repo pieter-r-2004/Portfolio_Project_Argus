@@ -1,0 +1,8 @@
+<calm>I will turn left now.</calm>
+<action>turn left</action>
+<calm>Moving forward three steps.</calm>
+<action>move forward 3 steps</action>
+<calm>Now I will turn right and step back.</calm>
+<action>turn right</action>
+<action>move back 1 step</action>
+<memory>Robot movement demonstration</memory>

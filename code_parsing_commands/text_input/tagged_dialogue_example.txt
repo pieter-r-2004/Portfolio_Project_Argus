@@ -1,0 +1,4 @@
+<curious>What is that sound?</curious>
+<calm>I will turn toward it <action>look left</action> and take a look.</calm>
+<memory>The user asked about an unfamiliar sound.</memory>
+<hopeful>Maybe we will find out together.</hopeful>

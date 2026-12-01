@@ -1,0 +1,2 @@
+hasnt been able of adding a proper speach to text model as these where all to heavy for my laptop and otherwise would cost money with all the other models running on my laptop they where just too much 
+If continue create link to home computer adds latency but only free way
